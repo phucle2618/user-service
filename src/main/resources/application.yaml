@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: user
+  datasource:
+    url: jdbc:mysql://localhost:3306/pos?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: root
+    password: zaq12wsx
+  logging:
+    level:
+      root: INFO
+      com.example.user: DEBUG
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
+      data-locations: classpath:data.sql
+
+server:
+  port: 8083
